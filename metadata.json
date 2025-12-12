@@ -1,0 +1,5 @@
+{
+  "name": "SpinDeck DJ",
+  "description": "A professional dual-deck DJ mixing application with Web Audio features, real-time waveform visualization, and a touch-friendly interface.",
+  "requestFramePermissions": []
+}
