@@ -9,7 +9,7 @@ interface TrackLoaderModalProps {
 }
 
 // @ts-ignore
-import * as mm from 'music-metadata-browser';
+import { parseBlob } from 'music-metadata';
 
 export const TrackLoaderModal: React.FC<TrackLoaderModalProps> = ({ isOpen, onClose, onLoadTrack }) => {
     // 1. All Hooks must be at the top level, unconditional
@@ -33,7 +33,7 @@ export const TrackLoaderModal: React.FC<TrackLoaderModalProps> = ({ isOpen, onCl
 
         try {
             console.log('Starting metadata parse for:', file.name);
-            const metadata = await mm.parseBlob(file);
+            const metadata = await parseBlob(file);
             console.log('Metadata result:', metadata);
 
             if (metadata.common.title) title = metadata.common.title;
